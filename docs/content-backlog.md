@@ -1,6 +1,6 @@
 # Notes to write: dependency injection
 
-- [ ] **Constructor injection in TypeScript** — decoupling classes without a framework
+- [x] **Constructor injection in TypeScript** — decoupling classes without a framework
 - [ ] **Decorators and `reflect-metadata`** — how a container reads constructor types
 - [ ] **A DI container in 30 lines** — a toy implementation
 - [ ] **Injecting interfaces** — tokens, `@inject` and circular dependencies

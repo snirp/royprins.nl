@@ -1,0 +1,89 @@
+# AGENTS.md
+
+## Project
+
+Personal website of Roy Prins (software development lead). Goals: motivate me to write out my thoughts, connect to others, continue to improve as a developer. The repo itself is a showcase of methodical, AI-assisted development — process artefacts matter as much as code.
+
+## Stack
+
+- Astro (static output), TypeScript strict
+- pnpm
+- Plain CSS: scoped `<style>` in `.astro` components; global tokens in `src/styles/`
+- Zero client-side JS by default. Islands / framework integrations require an ADR.
+- Hosting: Cloudflare Pages
+- Content: English, Markdown (MDX requires an ADR)
+
+## Layout
+
+```
+AGENTS.md            # this file
+docs/
+  spec.md            # what & why — do not change without explicit instruction
+  plan.md            # milestones and tasks — the source of work
+  adr/NNNN-*.md      # architecture decision records (MADR), append-only
+  devlog.md          # append-only session log, newest at bottom
+content/
+  notes/             # short technical notes
+  essays/            # long-form essays
+src/
+  content.config.ts  # collections via glob() loaders pointing at ../content
+```
+
+## Commands
+
+```sh
+pnpm install
+pnpm dev             # local dev server
+pnpm build           # static build to dist/
+pnpm check           # astro check (types + content schemas)
+pnpm lint
+```
+
+Run `pnpm check && pnpm lint && pnpm build` before every commit.
+
+## Workflow
+
+1. Work only on tasks from `docs/plan.md`. If asked to do something not in the plan, add it to the plan first.
+2. One task = one small, focused commit to `master` (or a few if needed). Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:`, `refactor:`, `content:`).
+3. Any non-trivial or hard-to-reverse choice (dependency, integration, structure, hosting config) → new ADR in `docs/adr/` with status `Proposed`; ask for approval before implementing.
+4. If the spec is ambiguous or conflicts with the task, stop and ask — do not guess.
+
+## Definition of done
+
+- `pnpm check`, `pnpm lint`, `pnpm build` pass
+- Task checked off in `docs/plan.md`
+- ADR written if a decision was made
+- Devlog entry appended (see below)
+- No new client-side JS, dependencies, or tracking without an ADR
+
+## Content rules
+
+- Never write or rewrite prose in `content/`: allowed only on explicit request.
+- Frontmatter must satisfy the schema in `src/content.config.ts`; extend the schema rather than bypass it.
+- Code samples in notes must be correct and runnable.
+
+## Quality bars
+
+- Lighthouse ≥ 95 on all categories; WCAG 2.2 AA
+- Semantic HTML, no layout shift, images via `astro:assets`
+- Works without JavaScript
+- No third-party trackers, fonts, or scripts loaded at runtime
+
+## Devlog
+
+Append one entry per task to `docs/devlog.md`:
+
+```md
+## YYYY-MM-DD — <task title>
+- Goal:
+- Approach:
+- Lessons: <optional; what worked, what didn't, agent corrections>
+```
+
+Keep entries to a few lines. Be honest in Lessons, including agent mistakes; this is source material for an essay on AI-assisted development.
+
+## Style
+
+- Comment only where code needs clarification.
+- Prefer platform features (HTML, CSS, Astro built-ins) over dependencies.
+- Keep changes surgical; do not refactor unrelated code.
