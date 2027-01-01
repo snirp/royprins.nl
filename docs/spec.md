@@ -51,12 +51,11 @@ Frontmatter:
 | Field | Required | Notes |
 |---|---|---|
 | `title` | yes | Rendered as the page `<h1>`; body must not repeat it |
+| `created` | yes | ISO date (`2027-01-01`); see [ADR 0002](adr/0002-store-dates-in-frontmatter.md) |
+| `updated` | no | ISO date; written by hand, shown only when present |
 | `description` | no | Meta description; falls back to the first paragraph |
 
-Derived at build time:
-
-- `created` — first commit of the file (`git log --follow`)
-- `updated` — last commit of the file; shown only if different from `created`
+Dates are written by hand, not derived from git: the Cloudflare build clones shallowly (verified in M2).
 
 ## Design
 
@@ -78,7 +77,7 @@ Derived at build time:
 
 Cloudflare Workers with static assets (`wrangler.jsonc`), built and deployed by Workers Builds on push to `master`, domain `royprins.nl`. Cloudflare as provider: positive prior experience, a free tier that suffices for a static site, and continuity. Workers rather than Pages because Cloudflare's current guidance for new projects points there, and it reads the pinned `packageManager` version. Easy to reverse: the output is a static `dist/`.
 
-- Build requires full git history for derived dates; whether the Cloudflare build provides it is verified in M2.
+- The Cloudflare build is a shallow clone (depth 1), so the build must not depend on git history.
 - DNS: registrar stays at TransIP, nameservers point to Cloudflare (M5). Required: Workers custom domains need Cloudflare-managed nameservers.
 
 ## Open questions
