@@ -36,7 +36,7 @@ Rolling-wave planning: the current milestone has a full checklist, the next has 
 - [X] Unstyled `/notes/` and `/notes/<slug>/`
 - [X] Add `wrangler.jsonc` (static assets from `dist`)
 - [X] Deploy to Cloudflare Workers (`*.workers.dev`): connect the GitHub repo in Workers Builds (manual); build command `pnpm build`, deploy command `npx wrangler deploy`
-- [ ] Verify git history in the Cloudflare build: print `git rev-parse --is-shallow-repository` and a file's `git log --follow` commit count in the build log; record the outcome in the devlog
+- [X] Verify git history in the Cloudflare build: print `git rev-parse --is-shallow-repository` and a file's `git log --follow` commit count in the build log; record the outcome in the devlog
 
 ## M3 Content complete
 
