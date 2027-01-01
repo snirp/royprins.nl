@@ -18,15 +18,15 @@ Rolling-wave planning: the current milestone has a full checklist, the next has 
 
 ## M1 Process setup ✓
 
-- [x] Choose process artefacts: AGENTS.md, spec, plan, ADRs, devlog
-- [x] [AGENTS.md](../AGENTS.md)
-- [x] [spec.md](spec.md): v1 scope
-- [x] [devlog.md](devlog.md)
+- [X] Choose process artefacts: AGENTS.md, spec, plan, ADRs, devlog
+- [X] [AGENTS.md](../AGENTS.md)
+- [X] [spec.md](spec.md): v1 scope
+- [X] [devlog.md](devlog.md)
 
 ## M2 Walking skeleton, deployed
 
-- [x] [plan.md](plan.md) (this docuement)
-- [ ] ADR 0001: Astro, static output
+- [X] [plan.md](plan.md) (this docuement)
+- [X] ADR 0001: Astro, static output
 - [ ] ADR 0002: Cloudflare Pages hosting
 - [ ] ADR 0003: content in root `content/` via `glob()` loaders
 - [ ] Scaffold Astro (pnpm, TypeScript strict); scripts `dev`, `build`, `check`

@@ -4,7 +4,7 @@ One entry per session, newest at the bottom. Format: see [AGENTS.md](../AGENTS.m
 
 ## 2026-12-31 · Process setup, agent instructions, spec
 
-**Milestone:** M1 · **Sessions:** 1
+`Milestone 1`
 
 **Goal:** Set up a methodical, AI-assisted workflow before writing any code; define v1 scope.
 
@@ -18,9 +18,11 @@ One entry per session, newest at the bottom. Format: see [AGENTS.md](../AGENTS.m
 - Simple format for devlog works best (single file)
 - These lessons lean heavily on personal experience, so agents can contribute little here
 
+
+
 ## 2027-01-01 · Walking skeleton
 
-**Milestone:** M2 · **Sessions:** 1
+`Milestone 2`
 
 **Goal:** Site live on Cloudflare Pages (`*.pages.dev`), rendering the constructor-injection note; ADRs 0001–0003 written; git history availability in the Cloudflare build verified.
 
@@ -29,7 +31,7 @@ One entry per session, newest at the bottom. Format: see [AGENTS.md](../AGENTS.m
 - Timeboxed the first session.
 
 **Lessons:**
-- Add lessons learned as you are working
+- Add lessons learned as I am working
 - Own the key documents: plan, spec, ADR. This ownership is what makes a developer the driver rather than passenger.
 - Guard against early detail. Agent will happily output a detailled planning a few milestones ahead, but this is counterproductive for several reasons (increase of my mental load, increased maintanance load, falling short of detailed goals)
 - ...
