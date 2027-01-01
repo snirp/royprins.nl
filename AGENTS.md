@@ -10,7 +10,7 @@ Personal website of Roy Prins (software development lead). Goals: motivate me to
 - pnpm
 - Plain CSS: scoped `<style>` in `.astro` components; global tokens in `src/styles/`
 - Zero client-side JS by default. Islands / framework integrations require an ADR.
-- Hosting: Cloudflare Pages
+- Hosting: Cloudflare Workers (static assets)
 - Content: English, Markdown (MDX requires an ADR)
 
 ## Layout

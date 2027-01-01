@@ -76,10 +76,10 @@ Derived at build time:
 
 ## Hosting
 
-Cloudflare Pages, domain `royprins.nl`, deployed on push to `master`. Chosen for positive prior experience, a free tier that suffices for a static site, and the provider's continuity. Easy to reverse: the output is a static `dist/`.
+Cloudflare Workers with static assets (`wrangler.jsonc`), built and deployed by Workers Builds on push to `master`, domain `royprins.nl`. Cloudflare as provider: positive prior experience, a free tier that suffices for a static site, and continuity. Workers rather than Pages because Cloudflare's current guidance for new projects points there, and it reads the pinned `packageManager` version. Easy to reverse: the output is a static `dist/`.
 
 - Build requires full git history for derived dates; whether the Cloudflare build provides it is verified in M2.
-- DNS: registrar stays at TransIP, nameservers point to Cloudflare (M5).
+- DNS: registrar stays at TransIP, nameservers point to Cloudflare (M5). Required: Workers custom domains need Cloudflare-managed nameservers.
 
 ## Open questions
 

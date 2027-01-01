@@ -27,14 +27,15 @@ Rolling-wave planning: the current milestone has a full checklist, the next has 
 
 - [X] [plan.md](plan.md) (this docuement)
 - [X] ADR 0001: Astro, static output
-- [X] Record hosting (Cloudflare Pages) in [spec.md](spec.md); no ADR, easy to reverse
+- [X] Record hosting (Cloudflare Workers with static assets) in [spec.md](spec.md); no ADR, easy to reverse
 - [X] Licences: MIT for code, CC BY 4.0 for content ([LICENSE](../LICENSE), [LICENSE-CONTENT](../LICENSE-CONTENT))
 - [X] Scaffold Astro: minimal template, no integrations, `.gitignore`; scripts `dev`, `build`, `check`; `tsconfig` extends `astro/tsconfigs/strictest`; `site: 'https://royprins.nl'`, `trailingSlash: 'always'`, `build.format: 'directory'`
 - [X] Pin toolchain: exact Astro version and `saveExact` in `pnpm-workspace.yaml`; `packageManager` (pnpm) and Node version (`.nvmrc`, `engines`)
 - [X] Move `notes/` to `content/`; add `title` frontmatter, remove body H1
 - [X] `src/content.config.ts`: `notes` collection (`title` required, `description` optional)
 - [X] Unstyled `/notes/` and `/notes/<slug>/`
-- [ ] Deploy to Cloudflare Pages (`*.pages.dev`): connect the GitHub repo (manual), build command `pnpm build`, output `dist`, Node and pnpm versions set
+- [X] Add `wrangler.jsonc` (static assets from `dist`)
+- [ ] Deploy to Cloudflare Workers (`*.workers.dev`): connect the GitHub repo in Workers Builds (manual); build command `pnpm build`, deploy command `npx wrangler deploy`
 - [ ] Verify git history in the Cloudflare build: print `git rev-parse --is-shallow-repository` and a file's `git log --follow` commit count in the build log; record the outcome in the devlog
 
 ## M3 Content complete
