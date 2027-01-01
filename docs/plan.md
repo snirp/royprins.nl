@@ -31,7 +31,7 @@ Rolling-wave planning: the current milestone has a full checklist, the next has 
 - [X] Licences: MIT for code, CC BY 4.0 for content ([LICENSE](../LICENSE), [LICENSE-CONTENT](../LICENSE-CONTENT))
 - [X] Scaffold Astro: minimal template, no integrations, `.gitignore`; scripts `dev`, `build`, `check`; `tsconfig` extends `astro/tsconfigs/strictest`; `site: 'https://royprins.nl'`, `trailingSlash: 'always'`, `build.format: 'directory'`
 - [X] Pin toolchain: exact Astro version and `saveExact` in `pnpm-workspace.yaml`; `packageManager` (pnpm) and Node version (`.nvmrc`, `engines`)
-- [ ] Move `notes/` to `content/`; add `title` frontmatter, remove body H1
+- [X] Move `notes/` to `content/`; add `title` frontmatter, remove body H1
 - [ ] `src/content.config.ts`: `notes` collection (`title` required, `description` optional)
 - [ ] Unstyled `/notes/` and `/notes/<slug>/`
 - [ ] Deploy to Cloudflare Pages (`*.pages.dev`): connect the GitHub repo (manual), build command `pnpm build`, output `dist`, Node and pnpm versions set

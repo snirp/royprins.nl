@@ -1,4 +1,6 @@
-# Plain constructor injection
+---
+title: Plain constructor injection
+---
 
 A class receives its collaborators as constructor parameters instead of creating them itself.
 
