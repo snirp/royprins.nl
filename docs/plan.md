@@ -28,20 +28,24 @@ Rolling-wave planning: the current milestone has a full checklist, the next has 
 - [X] [plan.md](plan.md) (this docuement)
 - [X] ADR 0001: Astro, static output
 - [X] Record hosting (Cloudflare Pages) in [spec.md](spec.md); no ADR, easy to reverse
-- [ ] Scaffold Astro (pnpm, TypeScript strict); scripts `dev`, `build`, `check`
-- [ ] Move `notes/`, `essays/` to `content/`; add `title` frontmatter, remove body H1
-- [ ] `src/content.config.ts`: `notes` and `essays` collections (`title` required, `description` optional)
+- [ ] Scaffold Astro: minimal template, no integrations, `.gitignore`; scripts `dev`, `build`, `check`; `tsconfig` extends `astro/tsconfigs/strictest`; `site: 'https://royprins.nl'`, `trailingSlash: 'always'`, `build.format: 'directory'`
+- [ ] Pin toolchain: exact Astro version and `save-exact` in `.npmrc`; `packageManager` (pnpm) and Node version (`.nvmrc`, `engines`)
+- [ ] Move `notes/` to `content/`; add `title` frontmatter, remove body H1
+- [ ] `src/content.config.ts`: `notes` collection (`title` required, `description` optional)
 - [ ] Unstyled `/notes/` and `/notes/<slug>/`
-- [ ] Deploy to Cloudflare Pages (`*.pages.dev`)
-- [ ] Verify whether full git history is available in the Cloudflare build
+- [ ] Deploy to Cloudflare Pages (`*.pages.dev`): connect the GitHub repo (manual), build command `pnpm build`, output `dist`, Node and pnpm versions set
+- [ ] Verify git history in the Cloudflare build: print `git rev-parse --is-shallow-repository` and a file's `git log --follow` commit count in the build log; record the outcome in the devlog
 
 ## M3 Content complete
 
+- Lint and format (new dependencies, approve first): ESLint (`typescript-eslint`, `eslint-plugin-astro` with a11y rules) and Prettier (`prettier-plugin-astro`); `.editorconfig`; `pnpm lint` runs both
+- `essays` collection (`essays/` moved to `content/`)
 - Git-derived dates (ADR 0002, approach depends on M2 finding)
 - Description fallback to first paragraph
 - Essays routes; list pages with title, date, description
 - Home: bio, photo, `mailto:` link, latest entries
 - 404 page
+- Conventions section in AGENTS.md, derived from the real code
 
 ## M4 Design
 
@@ -53,7 +57,7 @@ Rolling-wave planning: the current milestone has a full checklist, the next has 
 
 **Outcome:** v1 live on `royprins.nl`.
 
-**Done when:** CI runs check, lint and build; Lighthouse ≥ 95 in all categories; WCAG 2.2 AA; custom domain live.
+**Done when:** readme.md updated (commands, pointers to docs); CI runs check, lint and build; Lighthouse ≥ 95 in all categories; WCAG 2.2 AA; custom domain live.
 
 ## Later
 

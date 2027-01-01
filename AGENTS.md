@@ -39,7 +39,7 @@ pnpm check           # astro check (types + content schemas)
 pnpm lint
 ```
 
-Run `pnpm check && pnpm lint && pnpm build` before every commit.
+Run `pnpm check && pnpm lint && pnpm build` before every commit (`lint` exists from M3; until then, `check` and `build`).
 
 ## Workflow
 
@@ -50,7 +50,7 @@ Run `pnpm check && pnpm lint && pnpm build` before every commit.
 
 ## Definition of done
 
-- `pnpm check`, `pnpm lint`, `pnpm build` pass
+- `pnpm check`, `pnpm lint` (from M3), `pnpm build` pass
 - Task checked off in `docs/plan.md`
 - ADR written if a decision meets the criteria in Workflow rule 3
 - Devlog entry appended (see below)
@@ -58,7 +58,7 @@ Run `pnpm check && pnpm lint && pnpm build` before every commit.
 
 ## Content rules
 
-- Never write or rewrite prose in `content/`: allowed only on explicit request.
+- Never write or rewrite prose in `content/`: allowed only on explicit request. Otherwise mechanical edits only (frontmatter, moves, renames), no prose changes.
 - Frontmatter must satisfy the schema in `src/content.config.ts`; extend the schema rather than bypass it.
 - Code samples in notes must be correct and runnable.
 
