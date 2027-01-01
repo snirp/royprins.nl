@@ -76,7 +76,10 @@ Derived at build time:
 
 ## Hosting
 
-Cloudflare Pages, domain `royprins.nl`. Build requires full git history for derived dates.
+Cloudflare Pages, domain `royprins.nl`, deployed on push to `master`. Chosen for positive prior experience, a free tier that suffices for a static site, and the provider's continuity. Easy to reverse: the output is a static `dist/`.
+
+- Build requires full git history for derived dates; whether the Cloudflare build provides it is verified in M2.
+- DNS: registrar stays at TransIP, nameservers point to Cloudflare (M5).
 
 ## Open questions
 

@@ -27,8 +27,7 @@ Rolling-wave planning: the current milestone has a full checklist, the next has 
 
 - [X] [plan.md](plan.md) (this docuement)
 - [X] ADR 0001: Astro, static output
-- [ ] ADR 0002: Cloudflare Pages hosting
-- [ ] ADR 0003: content in root `content/` via `glob()` loaders
+- [X] Record hosting (Cloudflare Pages) in [spec.md](spec.md); no ADR, easy to reverse
 - [ ] Scaffold Astro (pnpm, TypeScript strict); scripts `dev`, `build`, `check`
 - [ ] Move `notes/`, `essays/` to `content/`; add `title` frontmatter, remove body H1
 - [ ] `src/content.config.ts`: `notes` and `essays` collections (`title` required, `description` optional)
@@ -38,7 +37,7 @@ Rolling-wave planning: the current milestone has a full checklist, the next has 
 
 ## M3 Content complete
 
-- Git-derived dates (ADR 0004, approach depends on M2 finding)
+- Git-derived dates (ADR 0002, approach depends on M2 finding)
 - Description fallback to first paragraph
 - Essays routes; list pages with title, date, description
 - Home: bio, photo, `mailto:` link, latest entries

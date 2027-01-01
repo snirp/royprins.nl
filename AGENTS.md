@@ -45,16 +45,16 @@ Run `pnpm check && pnpm lint && pnpm build` before every commit.
 
 1. Work only on tasks from `docs/plan.md`. If asked to do something not in the plan, add it to the plan first.
 2. One task = one small, focused commit to `master` (or a few if needed). Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:`, `refactor:`, `content:`).
-3. Any non-trivial or hard-to-reverse choice (dependency, integration, structure, hosting config) → new ADR in `docs/adr/` with status `Proposed`; ask for approval before implementing.
+3. Write an ADR (status `Proposed`, ask for approval before implementing) only for a decision that is hard to reverse, or that constrains how code is written, and that has real trade-offs between alternatives. Record everything else (hosting, file locations, small dependencies) as a line in the spec or plan.
 4. If the spec is ambiguous or conflicts with the task, stop and ask — do not guess.
 
 ## Definition of done
 
 - `pnpm check`, `pnpm lint`, `pnpm build` pass
 - Task checked off in `docs/plan.md`
-- ADR written if a decision was made
+- ADR written if a decision meets the criteria in Workflow rule 3
 - Devlog entry appended (see below)
-- No new client-side JS, dependencies, or tracking without an ADR
+- No new client-side JS or tracking without an ADR; no new dependencies without my approval
 
 ## Content rules
 
