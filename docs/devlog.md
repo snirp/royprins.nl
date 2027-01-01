@@ -23,7 +23,7 @@ One entry per session, newest at the bottom. Format: see [AGENTS.md](../AGENTS.m
 
 `Milestone 2`
 
-**Goal:** Site live on Cloudflare Pages (`*.pages.dev`), rendering the constructor-injection note; ADRs 0001–0003 written; git history availability in the Cloudflare build verified.
+**Goal:** Site live on Cloudflare Workers, rendering the constructor-injection note; ADRs 0001–0003 written; git history availability in the Cloudflare build verified.
 
 **Approach:**
 - Drafted plan.md with milestones and a session budget
