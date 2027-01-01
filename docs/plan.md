@@ -37,7 +37,7 @@ Rolling-wave planning: the current milestone has a full checklist, the next has 
 - [X] Add `wrangler.jsonc` (static assets from `dist`)
 - [X] Deploy to Cloudflare Workers (`*.workers.dev`): connect the GitHub repo in Workers Builds (manual); build command `pnpm build`, deploy command `npx wrangler deploy`
 - [X] Verify git history in the Cloudflare build: shallow clone, 1 commit available. Outcome: dates live in frontmatter, not git (see [spec.md](spec.md#content-model))
-- [ ] Restore the Cloudflare build command to `pnpm build` (manual)
+- [X] Restore the Cloudflare build command to `pnpm build` (manual)
 
 ## M3 Content complete
 
