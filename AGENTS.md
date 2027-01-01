@@ -71,13 +71,20 @@ Run `pnpm check && pnpm lint && pnpm build` before every commit.
 
 ## Devlog
 
-Append one entry per task to `docs/devlog.md`:
+Append one entry per session to `docs/devlog.md`, newest at the bottom:
 
 ```md
-## YYYY-MM-DD — <task title>
-- Goal:
-- Approach:
-- Lessons: <optional; what worked, what didn't, agent corrections>
+## YYYY-MM-DD · <title>
+
+**Milestone:** M<n> · **Sessions:** <count, e.g. 1 or 0.5>
+
+**Goal:** <one sentence, set at the start of the session>
+
+**Approach:**
+- <bullets>
+
+**Lessons:**
+- <what worked, what didn't, agent corrections; human-reviewed>
 ```
 
 Keep entries to a few lines. Be honest in Lessons, including agent mistakes; this is source material for an essay on AI-assisted development.
