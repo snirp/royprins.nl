@@ -28,7 +28,7 @@ One entry per session, newest at the bottom. Format: see [AGENTS.md](../AGENTS.m
 **Approach:**
 - Drafted plan.md with milestones and a session budget
 - Timeboxed the first session.
-- Verified the Cloudflare build: shallow clone, 1 commit. Git-derived dates dropped in favour of frontmatter dates (ADR 0002, proposed).
+- Verified the Cloudflare build: shallow clone, 1 commit. Git-derived dates dropped in favour of frontmatter dates; recorded in the spec, no ADR needed.
 
 **Lessons:**
 - Add lessons learned as I am working

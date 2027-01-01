@@ -51,11 +51,11 @@ Frontmatter:
 | Field | Required | Notes |
 |---|---|---|
 | `title` | yes | Rendered as the page `<h1>`; body must not repeat it |
-| `created` | yes | ISO date (`2027-01-01`); see [ADR 0002](adr/0002-store-dates-in-frontmatter.md) |
+| `created` | yes | ISO date (`2027-01-01`) |
 | `updated` | no | ISO date; written by hand, shown only when present |
 | `description` | no | Meta description; falls back to the first paragraph |
 
-Dates are written by hand, not derived from git: the Cloudflare build clones shallowly (verified in M2).
+Dates are written by hand, not derived from git. The Cloudflare build clones shallowly (verified in M2: depth 1), and git would also count mechanical commits (moves, formatting) as updates. `z.coerce.date()` parses dates as UTC, so render them in UTC.
 
 ## Design
 
