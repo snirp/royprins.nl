@@ -9,7 +9,7 @@ Rolling-wave planning: the current milestone has a full checklist, the next has 
 | Milestone | Budget | Actual |
 |---|---|---|
 | M1 Process setup | 2 | 2 |
-| M2 Walking skeleton, deployed | 1 | |
+| M2 Walking skeleton, deployed | 1 | 4 |
 | M3 Content complete | 1.5 | |
 | M4 Design | 2 | |
 | M5 Quality and launch | 1.5 | |

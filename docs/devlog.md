@@ -35,6 +35,5 @@ One entry per session, newest at the bottom. Format: see [AGENTS.md](../AGENTS.m
 - Own the key documents: plan, spec, ADR. This ownership is what makes a developer the driver rather than passenger.
 - Guard against early detail. Agent will happily output a detailled planning a few milestones ahead, but this is counterproductive for several reasons (increase of my mental load, increased maintanance load, falling short of detailed goals)
 - Guard against mechanical output. Without proper instructions, the agent adds ADRs for trivial decisions, generating output that dillutes the context and requies developer focus
-- A spec assumption (full git history at build time) was only tested late, by deploying the skeleton. The deploy found it wrong; test such assumptions as early as possible.
 - Plans need (iterative) refinement. They can be refined as you go along, but scope and budget will suffer
-- ...
+- Budget more time for new subjects and early development
