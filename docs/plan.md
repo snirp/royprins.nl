@@ -28,6 +28,7 @@ Rolling-wave planning: the current milestone has a full checklist, the next has 
 - [X] [plan.md](plan.md) (this docuement)
 - [X] ADR 0001: Astro, static output
 - [X] Record hosting (Cloudflare Pages) in [spec.md](spec.md); no ADR, easy to reverse
+- [X] Licences: MIT for code, CC BY 4.0 for content ([LICENSE](../LICENSE), [LICENSE-CONTENT](../LICENSE-CONTENT))
 - [X] Scaffold Astro: minimal template, no integrations, `.gitignore`; scripts `dev`, `build`, `check`; `tsconfig` extends `astro/tsconfigs/strictest`; `site: 'https://royprins.nl'`, `trailingSlash: 'always'`, `build.format: 'directory'`
 - [ ] Pin toolchain: exact Astro version and `save-exact` in `.npmrc`; `packageManager` (pnpm) and Node version (`.nvmrc`, `engines`)
 - [ ] Move `notes/` to `content/`; add `title` frontmatter, remove body H1
