@@ -33,7 +33,7 @@ Rolling-wave planning: the current milestone has a full checklist, the next has 
 - [X] Pin toolchain: exact Astro version and `saveExact` in `pnpm-workspace.yaml`; `packageManager` (pnpm) and Node version (`.nvmrc`, `engines`)
 - [X] Move `notes/` to `content/`; add `title` frontmatter, remove body H1
 - [X] `src/content.config.ts`: `notes` collection (`title` required, `description` optional)
-- [ ] Unstyled `/notes/` and `/notes/<slug>/`
+- [X] Unstyled `/notes/` and `/notes/<slug>/`
 - [ ] Deploy to Cloudflare Pages (`*.pages.dev`): connect the GitHub repo (manual), build command `pnpm build`, output `dist`, Node and pnpm versions set
 - [ ] Verify git history in the Cloudflare build: print `git rev-parse --is-shallow-repository` and a file's `git log --follow` commit count in the build log; record the outcome in the devlog
 
